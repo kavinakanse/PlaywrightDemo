@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","15845","@Web EndToEndProject","","Thu Nov 27 13:25:57 IST 2025","passed","Thu Nov 27 13:26:13 IST 2025","","EndToEndProject.spec.js","",""
+"","4095","@Web Login Demo","","Thu Nov 27 13:25:57 IST 2025","passed","Thu Nov 27 13:26:01 IST 2025","","demo.spec.js","",""
+"","1906","@Web Playwright Special methods","","Thu Nov 27 13:26:02 IST 2025","passed","Thu Nov 27 13:26:04 IST 2025","","llc.spec.js","",""
+"","5658","@Web Calender Demo","","Thu Nov 27 13:25:57 IST 2025","passed","Thu Nov 27 13:26:03 IST 2025","","Calender.spec.js","",""
